@@ -319,6 +319,18 @@
                     }
                 },
                 {
+                    "key": "field_vm_gen_modals_order_title_2",
+                    "label": "Заявка — заголовок для брачного агентства",
+                    "name": "order_title_2",
+                    "type": "text",
+                    "default_value": "Оставьте заявку и мы расскажем, чем брачное агентство может быть полезно лично для вас",
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    }
+                },
+                {
                     "key": "field_vm_gen_modals_order_submit",
                     "label": "Заявка — кнопка",
                     "name": "order_submit",
@@ -433,5 +445,5 @@
     "label_placement": "top",
     "instruction_placement": "label",
     "active": true,
-    "modified": 1795016232
+    "modified": 1815016232
 }

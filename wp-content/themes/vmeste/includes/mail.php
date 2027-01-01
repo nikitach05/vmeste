@@ -13,7 +13,8 @@ function send_form() {
   $mail->setFrom($mail_from, get_bloginfo('name'));
 
   $mail->isHTML(true);
-  $subject = get_bloginfo('name') . ' — заявка';
+  $is_quiz = !empty($_POST['form_type']) && $_POST['form_type'] === 'quiz';
+  $subject = get_bloginfo('name') . ($is_quiz ? ' — квиз' : ' — заявка');
   $mail->Subject = $subject;
 
   $body = '';
@@ -42,6 +43,46 @@ function send_form() {
   foreach ($fields as $key => $label) {
     if (!empty($_POST[$key])) {
       $body .= $label . ': ' . sanitize_text_field(wp_unslash($_POST[$key])) . '<br>';
+    }
+  }
+
+  if ($is_quiz) {
+    $quiz = get_field('quiz', theme_about_id());
+    $questions = is_array($quiz['questions'] ?? null) ? $quiz['questions'] : [];
+
+    foreach ($questions as $index => $question) {
+      if (!is_array($question)) {
+        continue;
+      }
+
+      $key = theme_quiz_field_name((int) $index);
+      $title = is_string($question['title'] ?? null) ? $question['title'] : '';
+      $label = trim(preg_replace('/\s+/u', ' ', wp_strip_all_tags(str_replace(['<br />', '<br/>', '<br>'], ' ', $title))));
+      if ($label === '') {
+        $label = $key;
+      }
+
+      $type = $question['type'] ?? 'single';
+
+      if ($type === 'multiple') {
+        if (empty($_POST[$key]) || !is_array($_POST[$key])) {
+          continue;
+        }
+
+        $values = array_filter(array_map(static function ($value) {
+          return sanitize_text_field(wp_unslash($value));
+        }, $_POST[$key]));
+
+        if ($values) {
+          $body .= $label . ': ' . implode(', ', $values) . '<br>';
+        }
+
+        continue;
+      }
+
+      if (!empty($_POST[$key])) {
+        $body .= $label . ': ' . sanitize_text_field(wp_unslash($_POST[$key])) . '<br>';
+      }
     }
   }
 
@@ -83,7 +124,7 @@ function connectSMTP() {
   $mail->SMTPAuth = true;
   $mail->SMTPDebug = 0;
 
-  $mail->Host = 'ssl://smtp.mail.ru';
+  $mail->Host = 'smtp.timeweb.ru';
   $mail->Username = 'info@dawaivmeste.ru';
   $mail->Password = 'T6eTdOyz7HFFHp';
   $mail->SMTPSecure = PHPMailer::ENCRYPTION_SMTPS;

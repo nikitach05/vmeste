@@ -8,11 +8,11 @@
 
 	<?php wp_head(); ?>
 
-	<?php $version = '1'; ?>
+	<?php $version = '10'; ?>
 	<link rel="stylesheet" href="<?= esc_url(PATH_DIST) ?>styles/main.css?v=<?= esc_attr($version) ?>">
 	<link rel="stylesheet" href="<?= esc_url(PATH_DIST) ?>styles/main2.css?v=<?= esc_attr($version) ?>">
 	<script type="module" src="<?= esc_url(PATH_DIST) ?>scripts/vendor.js?v=<?= esc_attr($version) ?>"></script>
-	<script type="module" src="<?= esc_url(PATH_DIST) ?>scripts/main.js?v=<?= esc_attr($version) ?>"></script>
+	<script type="module" src="<?= esc_url(PATH_DIST) ?>scripts/main2.js?v=<?= esc_attr($version) ?>"></script>
 	<script src="<?= esc_url(PATH_ASSETS) ?>custom.js?v=<?= esc_attr($version) ?>"></script>
 </head>
 

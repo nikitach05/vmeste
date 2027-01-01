@@ -1,5 +1,6 @@
 import { Fancybox } from "@fancyapps/ui";
 import "@fancyapps/ui/dist/fancybox/fancybox.css";
+import { showQuizSuccess } from "../components/quiz";
 
 // Clear form fields helper function
 function clearFormFields(form) {
@@ -92,28 +93,32 @@ async function sendForm(formData, form, button = null) {
 			);
 
 			if (action === "send_form") {
-				// Feedback forms
-				Fancybox.close(true);
+				if (form.classList.contains("quiz-form")) {
+					showQuizSuccess();
+				} else {
+					// Feedback forms
+					Fancybox.close(true);
 
-				Fancybox.show(
-					[
+					Fancybox.show(
+						[
+							{
+								src: "#success-modal",
+								type: "inline",
+							},
+						],
 						{
-							src: "#success-modal",
-							type: "inline",
-						},
-					],
-					{
-						mainClass: "is-form-modal",
-						hideScrollbar: false,
-						backdropClick: "close",
-						keyboard: {
-							Escape: "close",
-						},
-					}
-				);
+							mainClass: "is-form-modal",
+							hideScrollbar: false,
+							backdropClick: "close",
+							keyboard: {
+								Escape: "close",
+							},
+						}
+					);
 
-				// Clear form fields
-				clearFormFields(form);
+					// Clear form fields
+					clearFormFields(form);
+				}
 			}
 
 			// Redirect if needed

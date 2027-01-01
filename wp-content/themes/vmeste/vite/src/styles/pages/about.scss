@@ -976,7 +976,7 @@
         margin: 0;
         padding: 0 0 r(12);
         border: 0;
-        border-bottom: 1px solid rgba(180, 182, 200, 0.35);
+        border-bottom: 1px solid var(--dark);
     }
 
     &__label {
@@ -1010,6 +1010,10 @@
             &::placeholder {
                 color: var(--error);
             }
+        }
+
+        &:focus {
+            border-color: var(--light);
         }
     }
 

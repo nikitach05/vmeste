@@ -12,7 +12,7 @@ $ads = $section['ads_label'] ?? 'Я ознакомлен (а) с <a href="#">п�
 <section class="request p-indent" id="contacts">
 	<div class="container">
 		<div class="request__header">
-			<h2 class="request__title"><?= nl2br(esc_html(theme_text($section['title'] ?? '', "Давайте вместе сделаем шаг\nк осмысленным отношениям"))) ?></h2>
+			<h2 class="request__title"><?= $section['title'] ?? '' ?></h2>
 			<p class="request__text"><?= esc_html(theme_text($section['text'] ?? '', 'Оставьте заявку, чтобы открыть доступ к среде созвучных людей.')) ?></p>
 		</div>
 		<form class="request__form">

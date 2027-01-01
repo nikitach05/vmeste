@@ -14,6 +14,7 @@
     }
 
     &__content {
+        width: 100%;
         text-align: center;
         color: var(--accent-2);
     }
@@ -70,25 +71,48 @@
     }
 
     &__list {
-        display: none;
-        text-align: left;
-        flex-direction: column;
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
         align-items: flex-start;
-        justify-content: flex-start;
-        gap: r(8);
-        margin-top: r(32);
-        font-size: r(16);
-        line-height: 120%;
-        list-style: disc;
-        padding-left: r(20);
+        justify-content: center;
+        gap: slamp(r(16), r(40));
+        width: 100%;
+        max-width: r(1240);
+        margin: r(64) auto 0;
+        padding: 0;
+        font-size: slamp(r(14), r(18));
+        line-height: 130%;
+        list-style: none;
         color: var(--light);
 
+        @include media('<md') {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            max-width: r(640);
+        }
+
         @include media('<xs') {
-            display: flex;
+            grid-template-columns: 1fr;
+            gap: r(8);
+            max-width: r(300);
+            margin-top: r(32);
+            font-size: r(16);
+            line-height: 120%;
         }
 
         &-item {
-            text-align: left;
+            text-align: center;
+            text-wrap: balance;
+
+            &::before {
+                content: '';
+                display: inline-block;
+                width: r(4);
+                height: r(4);
+                margin-right: r(8);
+                border-radius: 50%;
+                background: currentColor;
+                vertical-align: .2em;
+            }
         }
     }
     
@@ -1115,7 +1139,7 @@
         font-family: var(--title);
         font-weight: 400;
         font-size: slamp(r(40), r(64));
-        line-height: 100%;
+        line-height: 80%;
         color: var(--headline);
     }
 
@@ -1318,7 +1342,7 @@
         width: 100%;
         padding: r(12) 0;
         border: 0;
-        border-bottom: 1px solid var(--secondary);
+        border-bottom: 1px solid var(--dark);
         border-radius: 0;
         background: transparent;
         color: var(--surface);
@@ -1333,7 +1357,7 @@
         display: flex;
         align-items: center;
         gap: r(12);
-        border-bottom: 1px solid var(--secondary);
+        border-bottom: 1px solid var(--dark);
 
         .request__input {
             flex: 1;
@@ -1564,8 +1588,8 @@
 
     &__badge {
         position: absolute;
-        left: r(12);
-        bottom: r(12);
+        left: r(24);
+        bottom: r(8);
         z-index: 1;
         padding: r(6) r(12);
         border-radius: r(100);
@@ -1676,6 +1700,7 @@
         .materials-card__media {
             aspect-ratio: 16 / 12;
             flex-shrink: 0;
+            padding: r(16) r(16) 0 r(16);
         }
     }
 

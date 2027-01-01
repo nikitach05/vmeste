@@ -11,7 +11,7 @@ $items = $section['items'] ?? [];
 	<div class="container">
 		<div class="partners__header">
 			<div class="partners__under-title under-title"><?= esc_html($section['under_title'] ?? '') ?></div>
-			<h2 class="partners__title"><?= nl2br(esc_html($section['title'] ?? '')) ?></h2>
+			<h2 class="partners__title"><?= $section['title'] ?? '' ?></h2>
 		</div>
 
 		<div class="partners__tabs">

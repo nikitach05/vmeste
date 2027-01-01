@@ -5,14 +5,6 @@ if (!theme_section_show($section)) {
 }
 
 $list = $section['list'] ?? [];
-if (empty($list)) {
-	$list = [
-		['text' => 'Формируем окружение под ваши ценности'],
-		['text' => 'Организуем интересные события и интеллектуальный досуг'],
-		['text' => 'Создаём условия для искреннего общения'],
-		['text' => 'Помогаем найти близких по духу людей'],
-	];
-}
 
 $clients = $section['clients'] ?? [];
 $client_fallbacks = ['clients/logo1.svg', 'logo2.png', 'logo3.png', 'clients/logo4.svg', 'clients/logo5.svg', 'clients/logo6.svg', 'clients/logo7.svg', 'logo8.png', 'clients/logo9.svg', 'clients/logo10.svg', 'clients/logo9.svg', 'clients/logo1.svg', 'logo2.png'];
@@ -24,11 +16,6 @@ $client_fallbacks = ['clients/logo1.svg', 'logo2.png', 'logo3.png', 'clients/log
 			<div class="main__under-title"><?= esc_html(theme_text($section['under_title'] ?? '', 'Интеллектуальная среда &Брачное агентство')) ?></div>
 			<h1 class="main__title"><span class="main__title-text"><?= esc_html(theme_text($section['title'] ?? '', 'ДАВАЙ ВМЕСТЕ')) ?></span></h1>
 			<div class="main__description"><?= $section['description'] ?? '<span>Ценностный фундамент</span> семьи и отношений' ?></div>
-			<ul class="main__list">
-				<?php foreach ($list as $item) : ?>
-					<li class="main__list-item"><?= esc_html($item['text'] ?? '') ?></li>
-				<?php endforeach; ?>
-			</ul>
 			<div class="main__buttons">
 				<?php
 				$btn1 = $section['button_primary'] ?? ['text' => 'Присоединиться'];
@@ -37,6 +24,13 @@ $client_fallbacks = ['clients/logo1.svg', 'logo2.png', 'logo3.png', 'clients/log
 				theme_button($btn2, 'btn btn--trans', [], empty($btn2['url']) ? 'button' : 'a');
 				?>
 			</div>
+			<?php if (!empty($list)) : ?>
+				<ul class="main__list">
+					<?php foreach ($list as $item) : ?>
+						<li class="main__list-item"><?= esc_html($item['text'] ?? '') ?></li>
+					<?php endforeach; ?>
+				</ul>
+			<?php endif; ?>
 		</div>
 
 		<div class="main__clients">

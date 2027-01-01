@@ -70,6 +70,9 @@ document.addEventListener('DOMContentLoaded', () => {
 		button.addEventListener("click", (e) => {
 			e.preventDefault();
 			const modalID = button.dataset.modal;
+			if (modalID === "quiz-modal") {
+				return;
+			}
 			const modal = document.querySelector(`#${modalID}`);
 
 			// Открываем модальное окно через Fancybox

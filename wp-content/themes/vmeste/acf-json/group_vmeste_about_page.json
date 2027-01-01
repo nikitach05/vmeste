@@ -982,6 +982,336 @@
             ]
         },
         {
+            "key": "field_vm_ab_tab_quiz",
+            "label": "Квиз",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_vm_ab_quiz",
+            "label": "Квиз",
+            "name": "quiz",
+            "type": "group",
+            "layout": "block",
+            "sub_fields": [
+                {
+                    "key": "field_vm_ab_quiz_show",
+                    "label": "Показать блок",
+                    "name": "show",
+                    "type": "true_false",
+                    "default_value": 1,
+                    "ui": 1,
+                    "ui_on_text": "",
+                    "ui_off_text": ""
+                },
+                {
+                    "key": "field_vm_ab_quiz_questions",
+                    "label": "Вопросы",
+                    "name": "questions",
+                    "type": "repeater",
+                    "layout": "block",
+                    "button_label": "Добавить вопрос",
+                    "sub_fields": [
+                        {
+                            "key": "field_vm_ab_quiz_q_title",
+                            "label": "Вопрос",
+                            "name": "title",
+                            "type": "text",
+                            "default_value": "",
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            }
+                        },
+                        {
+                            "key": "field_vm_ab_quiz_q_hint",
+                            "label": "Подсказка",
+                            "name": "hint",
+                            "type": "text",
+                            "default_value": "",
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            }
+                        },
+                        {
+                            "key": "field_vm_ab_quiz_q_type",
+                            "label": "Тип ответа",
+                            "name": "type",
+                            "type": "select",
+                            "choices": {
+                                "cards": "Карточки с фото",
+                                "single": "Один вариант",
+                                "multiple": "Несколько вариантов"
+                            },
+                            "default_value": "single",
+                            "return_format": "value",
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            }
+                        },
+                        {
+                            "key": "field_vm_ab_quiz_q_image",
+                            "label": "Изображение справа",
+                            "name": "image",
+                            "type": "image",
+                            "return_format": "id",
+                            "preview_size": "medium",
+                            "library": "all",
+                            "mime_types": "jpg,jpeg,png,webp,svg",
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            }
+                        },
+                        {
+                            "key": "field_vm_ab_quiz_q_options",
+                            "label": "Варианты ответа",
+                            "name": "options",
+                            "type": "repeater",
+                            "layout": "table",
+                            "button_label": "Добавить вариант",
+                            "sub_fields": [
+                                {
+                                    "key": "field_vm_ab_quiz_q_opt_text",
+                                    "label": "Текст",
+                                    "name": "text",
+                                    "type": "text",
+                                    "default_value": "",
+                                    "wrapper": {
+                                        "width": "70",
+                                        "class": "",
+                                        "id": ""
+                                    }
+                                },
+                                {
+                                    "key": "field_vm_ab_quiz_q_opt_image",
+                                    "label": "Фото",
+                                    "name": "image",
+                                    "type": "image",
+                                    "return_format": "id",
+                                    "preview_size": "medium",
+                                    "library": "all",
+                                    "mime_types": "jpg,jpeg,png,webp,svg",
+                                    "wrapper": {
+                                        "width": "30",
+                                        "class": "",
+                                        "id": ""
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "key": "field_vm_ab_quiz_result_title",
+                    "label": "Результат — заголовок",
+                    "name": "result_title",
+                    "type": "text",
+                    "default_value": "27 кандидатов",
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    }
+                },
+                {
+                    "key": "field_vm_ab_quiz_result_text",
+                    "label": "Результат — текст",
+                    "name": "result_text",
+                    "type": "textarea",
+                    "default_value": "в нашей базе агентства, которые могут соответствовать вашему запросу",
+                    "rows": 2,
+                    "new_lines": "br"
+                },
+                {
+                    "key": "field_vm_ab_quiz_result_btn",
+                    "label": "Результат — кнопка",
+                    "name": "result_button",
+                    "type": "text",
+                    "default_value": "Получить подборку",
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    }
+                },
+                {
+                    "key": "field_vm_ab_quiz_result_image",
+                    "label": "Результат — изображение",
+                    "name": "result_image",
+                    "type": "image",
+                    "return_format": "id",
+                    "preview_size": "medium",
+                    "library": "all",
+                    "mime_types": "jpg,jpeg,png,webp,svg",
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    }
+                },
+                {
+                    "key": "field_vm_ab_quiz_form_title",
+                    "label": "Форма — заголовок",
+                    "name": "form_title",
+                    "type": "text",
+                    "default_value": "Готовы узнать подробнее?",
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    }
+                },
+                {
+                    "key": "field_vm_ab_quiz_form_text",
+                    "label": "Форма — текст",
+                    "name": "form_text",
+                    "type": "textarea",
+                    "default_value": "Оставьте контакт — специалист свяжется с вами конфиденциально и расскажет о подходящих кандидатах",
+                    "rows": 2,
+                    "new_lines": "br"
+                },
+                {
+                    "key": "field_vm_ab_quiz_form_name",
+                    "label": "Форма — имя",
+                    "name": "name_placeholder",
+                    "type": "text",
+                    "default_value": "Ваше имя",
+                    "wrapper": {
+                        "width": "50",
+                        "class": "",
+                        "id": ""
+                    }
+                },
+                {
+                    "key": "field_vm_ab_quiz_form_phone",
+                    "label": "Форма — телефон",
+                    "name": "phone_placeholder",
+                    "type": "text",
+                    "default_value": "+7 999 999 99 99",
+                    "wrapper": {
+                        "width": "50",
+                        "class": "",
+                        "id": ""
+                    }
+                },
+                {
+                    "key": "field_vm_ab_quiz_privacy",
+                    "label": "Согласие на ПДн",
+                    "name": "privacy_label",
+                    "type": "wysiwyg",
+                    "default_value": "Я подтверждаю, что ознакомлен (а) с <a href=\"#\">политикой в отношении обработки персональных данных<\/a> и даю своё согласие на обработку персональных данных",
+                    "tabs": "all",
+                    "toolbar": "basic",
+                    "media_upload": 0,
+                    "delay": 0
+                },
+                {
+                    "key": "field_vm_ab_quiz_ads",
+                    "label": "Согласие на рассылку",
+                    "name": "ads_label",
+                    "type": "wysiwyg",
+                    "default_value": "Я ознакомлен (а) с <a href=\"#\">политикой рекламной рассылки<\/a>",
+                    "tabs": "all",
+                    "toolbar": "basic",
+                    "media_upload": 0,
+                    "delay": 0
+                },
+                {
+                    "key": "field_vm_ab_quiz_form_submit",
+                    "label": "Форма — кнопка",
+                    "name": "form_submit",
+                    "type": "text",
+                    "default_value": "Получить подборку",
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    }
+                },
+                {
+                    "key": "field_vm_ab_quiz_form_image",
+                    "label": "Форма — изображение",
+                    "name": "form_image",
+                    "type": "image",
+                    "return_format": "id",
+                    "preview_size": "medium",
+                    "library": "all",
+                    "mime_types": "jpg,jpeg,png,webp,svg",
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    }
+                },
+                {
+                    "key": "field_vm_ab_quiz_success_logo",
+                    "label": "Успех — логотип",
+                    "name": "success_logo",
+                    "type": "text",
+                    "default_value": "ДАВАЙ ВМЕСТЕ",
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    }
+                },
+                {
+                    "key": "field_vm_ab_quiz_success_title",
+                    "label": "Успех — заголовок",
+                    "name": "success_title",
+                    "type": "text",
+                    "default_value": "Спасибо!",
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    }
+                },
+                {
+                    "key": "field_vm_ab_quiz_success_text",
+                    "label": "Успех — текст",
+                    "name": "success_text",
+                    "type": "textarea",
+                    "default_value": "мы свяжемся с вами\nв ближайшее время",
+                    "rows": 2,
+                    "new_lines": "br"
+                },
+                {
+                    "key": "field_vm_ab_quiz_success_btn",
+                    "label": "Успех — кнопка",
+                    "name": "success_button",
+                    "type": "text",
+                    "default_value": "Вернуться на главную",
+                    "wrapper": {
+                        "width": "50",
+                        "class": "",
+                        "id": ""
+                    }
+                },
+                {
+                    "key": "field_vm_ab_quiz_success_url",
+                    "label": "Успех — ссылка",
+                    "name": "success_url",
+                    "type": "url",
+                    "default_value": "\/",
+                    "wrapper": {
+                        "width": "50",
+                        "class": "",
+                        "id": ""
+                    }
+                }
+            ]
+        },
+        {
             "key": "field_vm_ab_tab_anketa",
             "label": "Анкета",
             "name": "",
@@ -1141,5 +1471,5 @@
     "label_placement": "top",
     "instruction_placement": "label",
     "active": true,
-    "modified": 1794912426
+    "modified": 1798814000
 }

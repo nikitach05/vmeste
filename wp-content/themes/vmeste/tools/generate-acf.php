@@ -579,6 +579,42 @@ $about = [
             text_field('field_vm_ab_survey_note', 'note', 'Примечание', '*Данные придут на вашу почту'),
         ]),
 
+        tab('field_vm_ab_tab_quiz', 'Квиз'),
+        group('field_vm_ab_quiz', 'quiz', 'Квиз', [
+            show_field('field_vm_ab_quiz_show'),
+            repeater('field_vm_ab_quiz_questions', 'questions', 'Вопросы', [
+                text_field('field_vm_ab_quiz_q_title', 'title', 'Вопрос'),
+                text_field('field_vm_ab_quiz_q_hint', 'hint', 'Подсказка'),
+                select_field('field_vm_ab_quiz_q_type', 'type', 'Тип ответа', [
+                    'cards' => 'Карточки с фото',
+                    'single' => 'Один вариант',
+                    'multiple' => 'Несколько вариантов',
+                ], 'single', ''),
+                image_field('field_vm_ab_quiz_q_image', 'image', 'Изображение справа'),
+                repeater('field_vm_ab_quiz_q_options', 'options', 'Варианты ответа', [
+                    text_field('field_vm_ab_quiz_q_opt_text', 'text', 'Текст', '', '70'),
+                    image_field('field_vm_ab_quiz_q_opt_image', 'image', 'Фото', '30'),
+                ], 'Добавить вариант', 'table'),
+            ], 'Добавить вопрос'),
+            text_field('field_vm_ab_quiz_result_title', 'result_title', 'Результат — заголовок', '27 кандидатов'),
+            textarea_field('field_vm_ab_quiz_result_text', 'result_text', 'Результат — текст', 'в нашей базе агентства, которые могут соответствовать вашему запросу', 2),
+            text_field('field_vm_ab_quiz_result_btn', 'result_button', 'Результат — кнопка', 'Получить подборку'),
+            image_field('field_vm_ab_quiz_result_image', 'result_image', 'Результат — изображение'),
+            text_field('field_vm_ab_quiz_form_title', 'form_title', 'Форма — заголовок', 'Готовы узнать подробнее?'),
+            textarea_field('field_vm_ab_quiz_form_text', 'form_text', 'Форма — текст', 'Оставьте контакт — специалист свяжется с вами конфиденциально и расскажет о подходящих кандидатах', 2),
+            text_field('field_vm_ab_quiz_form_name', 'name_placeholder', 'Форма — имя', 'Ваше имя', '50'),
+            text_field('field_vm_ab_quiz_form_phone', 'phone_placeholder', 'Форма — телефон', '+7 999 999 99 99', '50'),
+            wysiwyg_field('field_vm_ab_quiz_privacy', 'privacy_label', 'Согласие на ПДн', 'Я подтверждаю, что ознакомлен (а) с <a href="#">политикой в отношении обработки персональных данных</a> и даю своё согласие на обработку персональных данных'),
+            wysiwyg_field('field_vm_ab_quiz_ads', 'ads_label', 'Согласие на рассылку', 'Я ознакомлен (а) с <a href="#">политикой рекламной рассылки</a>'),
+            text_field('field_vm_ab_quiz_form_submit', 'form_submit', 'Форма — кнопка', 'Получить подборку'),
+            image_field('field_vm_ab_quiz_form_image', 'form_image', 'Форма — изображение'),
+            text_field('field_vm_ab_quiz_success_logo', 'success_logo', 'Успех — логотип', 'ДАВАЙ ВМЕСТЕ'),
+            text_field('field_vm_ab_quiz_success_title', 'success_title', 'Успех — заголовок', 'Спасибо!'),
+            textarea_field('field_vm_ab_quiz_success_text', 'success_text', 'Успех — текст', "мы свяжемся с вами\nв ближайшее время", 2),
+            text_field('field_vm_ab_quiz_success_btn', 'success_button', 'Успех — кнопка', 'Вернуться на главную', '50'),
+            url_field('field_vm_ab_quiz_success_url', 'success_url', 'Успех — ссылка', '/', '50'),
+        ]),
+
         tab('field_vm_ab_tab_anketa', 'Анкета'),
         group('field_vm_ab_anketa', 'anketa', 'Анкета', [
             show_field('field_vm_ab_anketa_show'),

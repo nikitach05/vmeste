@@ -1556,8 +1556,10 @@
                     "key": "field_vm_fp_partners_title",
                     "label": "Заголовок",
                     "name": "title",
-                    "type": "text",
+                    "type": "textarea",
                     "default_value": "Союзники и резиденты экосистемы",
+                    "rows": 2,
+                    "new_lines": "br",
                     "wrapper": {
                         "width": "",
                         "class": "",
@@ -1781,7 +1783,9 @@
                     "key": "field_vm_fp_request_title",
                     "label": "Заголовок",
                     "name": "title",
-                    "type": "text",
+                    "type": "textarea",
+                    "rows": 2,
+                    "new_lines": "br",
                     "default_value": "Давайте вместе сделаем шаг к осмысленным отношениям",
                     "wrapper": {
                         "width": "",
@@ -1861,5 +1865,5 @@
     "label_placement": "top",
     "instruction_placement": "label",
     "active": true,
-    "modified": 1794911296
+    "modified": 1799560175
 }

@@ -4,6 +4,7 @@ require_once( ABSPATH . 'vendor/autoload.php' );
 
 require_once( 'includes/constants.php' );
 require_once( 'includes/helpers.php' );
+require_once( 'includes/quiz.php' );
 
 remove_action('wp_head', 'rsd_link');
 remove_action('wp_head', 'wlwmanifest_link');

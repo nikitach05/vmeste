@@ -1,0 +1,173 @@
+<div id="quiz-modal" style="display: none;">
+    <div class="quiz-modal">
+        <button class="quiz-modal__close" type="button" data-fancybox-close aria-label="Закрыть">
+            <svg>
+                <use href="/src/assets/img/svg-sprite/sprite.svg#close"></use>
+            </svg>
+        </button>
+
+        <form class="quiz-modal__form quiz-form" novalidate>
+            <input type="hidden" name="form_type" value="quiz">
+
+            <div class="quiz-modal__main">
+                <div class="quiz-modal__step is-active" data-step="1" data-kind="question" data-type="cards" data-image="/src/assets/img/q1.webp">
+                    <h2 class="quiz-modal__title">Кого вы ищете?</h2>
+                    <div class="quiz-modal__cards">
+                        <label class="quiz-modal__card">
+                            <img class="quiz-modal__card-image" src="/src/assets/img/woman.webp" alt="">
+                            <span class="quiz-modal__choice">
+                                <input class="quiz-modal__input" type="radio" name="looking_for" value="Женщину">
+                                <span class="quiz-modal__mark" aria-hidden="true"></span>
+                                <span class="quiz-modal__choice-text">Женщину</span>
+                            </span>
+                        </label>
+                        <label class="quiz-modal__card">
+                            <img class="quiz-modal__card-image" src="/src/assets/img/man.webp" alt="">
+                            <span class="quiz-modal__choice">
+                                <input class="quiz-modal__input" type="radio" name="looking_for" value="Мужчину">
+                                <span class="quiz-modal__mark" aria-hidden="true"></span>
+                                <span class="quiz-modal__choice-text">Мужчину</span>
+                            </span>
+                        </label>
+                    </div>
+                    <div class="quiz-modal__nav">
+                        <button class="quiz-modal__back" type="button" disabled>Назад</button>
+                        <span class="quiz-modal__progress">01/05</span>
+                        <button class="btn btn--primary quiz-modal__next" type="button">Далее</button>
+                    </div>
+                </div>
+
+                <div class="quiz-modal__step" data-step="2" data-kind="question" data-type="single" data-image="/src/assets/img/q2.webp">
+                    <h2 class="quiz-modal__title">Ваш возраст</h2>
+                    <div class="quiz-modal__pills">
+                        <label class="quiz-modal__pill"><input class="quiz-modal__input" type="radio" name="age" value="до 30"><span class="quiz-modal__mark" aria-hidden="true"></span><span class="quiz-modal__pill-text">до 30</span></label>
+                        <label class="quiz-modal__pill"><input class="quiz-modal__input" type="radio" name="age" value="36-40"><span class="quiz-modal__mark" aria-hidden="true"></span><span class="quiz-modal__pill-text">36-40</span></label>
+                        <label class="quiz-modal__pill"><input class="quiz-modal__input" type="radio" name="age" value="46-50"><span class="quiz-modal__mark" aria-hidden="true"></span><span class="quiz-modal__pill-text">46-50</span></label>
+                        <label class="quiz-modal__pill"><input class="quiz-modal__input" type="radio" name="age" value="56+"><span class="quiz-modal__mark" aria-hidden="true"></span><span class="quiz-modal__pill-text">56+</span></label>
+                        <label class="quiz-modal__pill"><input class="quiz-modal__input" type="radio" name="age" value="30-35"><span class="quiz-modal__mark" aria-hidden="true"></span><span class="quiz-modal__pill-text">30-35</span></label>
+                        <label class="quiz-modal__pill"><input class="quiz-modal__input" type="radio" name="age" value="41-45"><span class="quiz-modal__mark" aria-hidden="true"></span><span class="quiz-modal__pill-text">41-45</span></label>
+                        <label class="quiz-modal__pill"><input class="quiz-modal__input" type="radio" name="age" value="51-55"><span class="quiz-modal__mark" aria-hidden="true"></span><span class="quiz-modal__pill-text">51-55</span></label>
+                    </div>
+                    <div class="quiz-modal__nav">
+                        <button class="quiz-modal__back" type="button">Назад</button>
+                        <span class="quiz-modal__progress">02/05</span>
+                        <button class="btn btn--primary quiz-modal__next" type="button">Далее</button>
+                    </div>
+                </div>
+
+                <div class="quiz-modal__step" data-step="3" data-kind="question" data-type="single" data-image="/src/assets/img/q3.webp">
+                    <h2 class="quiz-modal__title">Какой возраст партнёра<br>вам подходит?</h2>
+                    <div class="quiz-modal__pills">
+                        <label class="quiz-modal__pill"><input class="quiz-modal__input" type="radio" name="partner_age" value="до 30"><span class="quiz-modal__mark" aria-hidden="true"></span><span class="quiz-modal__pill-text">до 30</span></label>
+                        <label class="quiz-modal__pill"><input class="quiz-modal__input" type="radio" name="partner_age" value="36-40"><span class="quiz-modal__mark" aria-hidden="true"></span><span class="quiz-modal__pill-text">36-40</span></label>
+                        <label class="quiz-modal__pill"><input class="quiz-modal__input" type="radio" name="partner_age" value="46-50"><span class="quiz-modal__mark" aria-hidden="true"></span><span class="quiz-modal__pill-text">46-50</span></label>
+                        <label class="quiz-modal__pill"><input class="quiz-modal__input" type="radio" name="partner_age" value="56+"><span class="quiz-modal__mark" aria-hidden="true"></span><span class="quiz-modal__pill-text">56+</span></label>
+                        <label class="quiz-modal__pill"><input class="quiz-modal__input" type="radio" name="partner_age" value="30-35"><span class="quiz-modal__mark" aria-hidden="true"></span><span class="quiz-modal__pill-text">30-35</span></label>
+                        <label class="quiz-modal__pill"><input class="quiz-modal__input" type="radio" name="partner_age" value="41-45"><span class="quiz-modal__mark" aria-hidden="true"></span><span class="quiz-modal__pill-text">41-45</span></label>
+                        <label class="quiz-modal__pill"><input class="quiz-modal__input" type="radio" name="partner_age" value="51-55"><span class="quiz-modal__mark" aria-hidden="true"></span><span class="quiz-modal__pill-text">51-55</span></label>
+                    </div>
+                    <div class="quiz-modal__nav">
+                        <button class="quiz-modal__back" type="button">Назад</button>
+                        <span class="quiz-modal__progress">03/05</span>
+                        <button class="btn btn--primary quiz-modal__next" type="button">Далее</button>
+                    </div>
+                </div>
+
+                <div class="quiz-modal__step" data-step="4" data-kind="question" data-type="multiple" data-image="/src/assets/img/q4.webp">
+                    <h2 class="quiz-modal__title">Где вы готовы строить<br>отношения?</h2>
+                    <p class="quiz-modal__hint">Можно выбрать несколько вариантов</p>
+                    <div class="quiz-modal__checks">
+                        <label class="quiz-modal__check"><input class="quiz-modal__input" type="checkbox" name="locations[]" value="Россия"><span class="quiz-modal__box" aria-hidden="true"></span><span class="quiz-modal__check-text">Россия</span></label>
+                        <label class="quiz-modal__check"><input class="quiz-modal__input" type="checkbox" name="locations[]" value="Китай"><span class="quiz-modal__box" aria-hidden="true"></span><span class="quiz-modal__check-text">Китай</span></label>
+                        <label class="quiz-modal__check"><input class="quiz-modal__input" type="checkbox" name="locations[]" value="Турция"><span class="quiz-modal__box" aria-hidden="true"></span><span class="quiz-modal__check-text">Турция</span></label>
+                        <label class="quiz-modal__check"><input class="quiz-modal__input" type="checkbox" name="locations[]" value="Другая страна"><span class="quiz-modal__box" aria-hidden="true"></span><span class="quiz-modal__check-text">Другая страна</span></label>
+                        <label class="quiz-modal__check"><input class="quiz-modal__input" type="checkbox" name="locations[]" value="Европа"><span class="quiz-modal__box" aria-hidden="true"></span><span class="quiz-modal__check-text">Европа</span></label>
+                        <label class="quiz-modal__check"><input class="quiz-modal__input" type="checkbox" name="locations[]" value="Готов(а) рассматривать отношения на расстоянии"><span class="quiz-modal__box" aria-hidden="true"></span><span class="quiz-modal__check-text">Готов(а) рассматривать отношения на расстоянии</span></label>
+                        <label class="quiz-modal__check"><input class="quiz-modal__input" type="checkbox" name="locations[]" value="ОАЭ"><span class="quiz-modal__box" aria-hidden="true"></span><span class="quiz-modal__check-text">ОАЭ</span></label>
+                    </div>
+                    <div class="quiz-modal__nav">
+                        <button class="quiz-modal__back" type="button">Назад</button>
+                        <span class="quiz-modal__progress">04/05</span>
+                        <button class="btn btn--primary quiz-modal__next" type="button">Далее</button>
+                    </div>
+                </div>
+
+                <div class="quiz-modal__step" data-step="5" data-kind="question" data-type="multiple" data-image="/src/assets/img/q5.webp">
+                    <h2 class="quiz-modal__title">Что для вас обязательно<br>в отношениях?</h2>
+                    <p class="quiz-modal__hint">Можно выбрать несколько вариантов</p>
+                    <div class="quiz-modal__checks">
+                        <label class="quiz-modal__check"><input class="quiz-modal__input" type="checkbox" name="requirements[]" value="Серьёзные отношения и семья"><span class="quiz-modal__box" aria-hidden="true"></span><span class="quiz-modal__check-text">Серьёзные отношения и семья</span></label>
+                        <label class="quiz-modal__check"><input class="quiz-modal__input" type="checkbox" name="requirements[]" value="Определённый уровень образования / профессии"><span class="quiz-modal__box" aria-hidden="true"></span><span class="quiz-modal__check-text">Определённый уровень образования / профессии</span></label>
+                        <label class="quiz-modal__check"><input class="quiz-modal__input" type="checkbox" name="requirements[]" value="Наличие / отсутствие детей"><span class="quiz-modal__box" aria-hidden="true"></span><span class="quiz-modal__check-text">Наличие / отсутствие детей</span></label>
+                        <label class="quiz-modal__check"><input class="quiz-modal__input" type="checkbox" name="requirements[]" value="Схожий образ жизни"><span class="quiz-modal__box" aria-hidden="true"></span><span class="quiz-modal__check-text">Схожий образ жизни</span></label>
+                        <label class="quiz-modal__check"><input class="quiz-modal__input" type="checkbox" name="requirements[]" value="Готовность к переезду"><span class="quiz-modal__box" aria-hidden="true"></span><span class="quiz-modal__check-text">Готовность к переезду</span></label>
+                        <label class="quiz-modal__check"><input class="quiz-modal__input" type="checkbox" name="requirements[]" value="Общие ценности"><span class="quiz-modal__box" aria-hidden="true"></span><span class="quiz-modal__check-text">Общие ценности</span></label>
+                    </div>
+                    <div class="quiz-modal__nav">
+                        <button class="quiz-modal__back" type="button">Назад</button>
+                        <span class="quiz-modal__progress">05/05</span>
+                        <button class="btn btn--primary quiz-modal__next" type="button">Далее</button>
+                    </div>
+                </div>
+
+                <div class="quiz-modal__step quiz-modal__step--result" data-step="6" data-kind="result" data-image="/src/assets/img/q6.webp">
+                    <h2 class="quiz-modal__result-title">27 кандидатов</h2>
+                    <p class="quiz-modal__result-text">в нашей базе агентства, которые могут соответствовать вашему запросу</p>
+                    <div class="quiz-modal__tags" data-quiz-tags></div>
+                    <div class="quiz-modal__nav quiz-modal__nav--result">
+                        <button class="quiz-modal__back" type="button">Назад</button>
+                        <button class="btn btn--primary quiz-modal__next quiz-modal__result-btn" type="button">Получить подборку</button>
+                    </div>
+                </div>
+
+                <div class="quiz-modal__step quiz-modal__step--form" data-step="7" data-kind="form" data-image="/src/assets/img/q7.webp">
+                    <h2 class="quiz-modal__title">Готовы узнать подробнее?</h2>
+                    <p class="quiz-modal__form-text">Оставьте контакт — специалист свяжется с вами конфиденциально и расскажет о подходящих кандидатах</p>
+                    <div class="quiz-modal__fields">
+                        <input class="request__input input required" type="text" name="name" placeholder="Ваше имя" autocomplete="name">
+                        <div class="request__phone">
+                            <img class="request__flag" src="/src/assets/img/svg/ru.svg" alt="">
+                            <input class="request__input input required" type="tel" name="phone" placeholder="+7 999 999 99 99" autocomplete="tel">
+                        </div>
+                        <div class="request__checks">
+                            <div class="field checkbox-field">
+                                <div class="checkbox-field__box">
+                                    <input type="checkbox" class="checkbox-field__input required" name="privacy">
+                                </div>
+                                <div class="checkbox-field__label">Я подтверждаю, что ознакомлен (а) с <a href="#">политикой в отношении обработки персональных данных</a> и даю своё согласие на обработку персональных данных</div>
+                            </div>
+                            <div class="field checkbox-field">
+                                <div class="checkbox-field__box">
+                                    <input type="checkbox" class="checkbox-field__input required" name="ads">
+                                </div>
+                                <div class="checkbox-field__label">Я ознакомлен (а) с <a href="#">политикой рекламной рассылки</a></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="quiz-modal__nav quiz-modal__nav--form">
+                        <button class="quiz-modal__back" type="button">Назад</button>
+                        <button class="btn btn--primary quiz-modal__submit send-form" type="button">Получить подборку</button>
+                    </div>
+                </div>
+            </div>
+        </form>
+
+        <div class="quiz-modal__media">
+            <img class="quiz-modal__image" src="/src/assets/img/q1.webp" alt="">
+        </div>
+    </div>
+</div>
+
+<div id="quiz-success-modal" style="display: none;">
+    <div class="quiz-success">
+        <button class="quiz-modal__close" type="button" data-fancybox-close aria-label="Закрыть">
+            <svg>
+                <use href="/src/assets/img/svg-sprite/sprite.svg#close"></use>
+            </svg>
+        </button>
+        <div class="quiz-success__logo">ДАВАЙ ВМЕСТЕ</div>
+        <h2 class="quiz-success__title">Спасибо!</h2>
+        <p class="quiz-success__text">мы свяжемся с вами<br>в ближайшее время</p>
+        <a class="btn btn--primary quiz-success__btn" href="/">Вернуться на главную</a>
+    </div>
+</div>

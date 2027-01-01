@@ -1,6 +1,6 @@
 <?php
 $modals = $args['modals'] ?? (get_field('modals', 'option') ?: []);
-$order_title = theme_text($modals['order_title'] ?? '', 'Оставьте заявку и мы расскажем, чем клуб может быть полезен лично для вас');
+$order_title = is_front_page() ? $modals['order_title'] : $modals['order_title_2'] ?? '';
 $order_submit = theme_text($modals['order_submit'] ?? '', 'Отправить заявку');
 $privacy = $modals['privacy_label'] ?? 'Я подтверждаю, что ознакомлен (а) с <a href="#">политикой в отношении обработки персональных данных</a> и даю своё <a href="#">согласие</a> на обработку персональных данных';
 $ads = $modals['ads_label'] ?? 'Я ознакомлен (а) с <a href="#">политикой рекламной рассылки</a> и даю своё <a href="#">согласие</a> на рекламную рассылку';
@@ -53,3 +53,5 @@ $success_text = theme_text($modals['success_text'] ?? '', 'Менеджер св
 		<p class="success-modal__text"><?= esc_html($success_text) ?></p>
 	</div>
 </div>
+
+<?php get_template_part('template-parts/shared/quiz-modal'); ?>
